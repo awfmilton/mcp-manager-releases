@@ -9,15 +9,15 @@ Get the latest release for your platform from the [Releases page](https://github
 | Platform | File |
 |---|---|
 | Windows 10/11 | .exe installer |
-| macOS | .dmg |
+| macOS | Not available yet |
 | Linux | .AppImage or .deb |
 
-### macOS note (beta)
+### macOS
 
-Right-click the .dmg and choose **Open**, then click **Open** again in the dialog. This is only needed until the app is signed with an Apple Developer certificate.
+The macOS version of the current beta is not available yet. It will be listed here when it is ready. Earlier macOS builds are too old to recommend.
 
 ## Support
 
 Questions or bug reports: alex@tbay.tk
 
-**Latest:** v1.0.0-beta.13 (Windows, Linux) · macOS: v1.0.0-beta.4
+**Latest:** v1.0.0-beta.25 (Windows, Linux) · macOS: not available yet
