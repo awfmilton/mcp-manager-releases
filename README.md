@@ -20,4 +20,4 @@ The macOS version of the current beta is not available yet. It will be listed he
 
 Questions or bug reports: alex@tbay.tk
 
-**Latest:** v1.0.0-beta.25.2 (Windows, Linux) · macOS: not available yet
+**Latest:** v1.0.0-beta.25.3 (Windows, Linux) · macOS: not available yet
